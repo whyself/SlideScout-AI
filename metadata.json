@@ -1,0 +1,5 @@
+{
+  "name": "SlideScout AI",
+  "description": "Intelligent video-to-slide extractor. Detects slide transitions using frame difference algorithms (MSE/SSIM logic) and uses Gemini 2.5 Flash to analyze and summarize slide content.",
+  "requestFramePermissions": []
+}
